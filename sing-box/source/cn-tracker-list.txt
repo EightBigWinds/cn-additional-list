@@ -23,16 +23,14 @@ open.tracker.ink
 opentor.org
 p4p.arenabg.com
 retracker.hotplug.ru
-retracker01-msk-virt.corbina.net
 stairs.lat
 t.213891.xyz
 torrent.tracker.durukanbal.com
 torrentsmd.com
 tr.abiir.top
-tr.abir.ga
-tr.burnabyhighstar.com
 tr4ck3r.duckdns.org
 tracker-udp.gbitt.info
+tracker.23794.top
 tracker.7471.top
 tracker.alt.cx
 tracker.augrains.com
@@ -48,6 +46,7 @@ tracker.foreverpirates.co
 tracker.gmi.gd
 tracker.ilibr.org
 tracker.internetwarriors.net
+tracker.ixuexi.click
 tracker.kuroy.me
 tracker.mywaifu.best
 tracker.nekomi.cn
@@ -62,9 +61,11 @@ tracker.qingwapt.org
 tracker.qu.ax
 tracker.renfei.net
 tracker.skyts.net
+tracker.t-rb.org
 tracker.torrent.eu.org
 tracker.torrents.observer
 tracker.transfur.org
+tracker.tryhackx.org
 tracker.vectahosting.eu
 tracker.waaa.moe
 tracker.wildkat.net

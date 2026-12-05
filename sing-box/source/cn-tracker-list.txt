@@ -24,7 +24,6 @@ open.tracker.ink
 opentor.org
 p4p.arenabg.com
 retracker.hotplug.ru
-retracker01-msk-virt.corbina.net
 stairs.lat
 t.213891.xyz
 t.overflow.biz

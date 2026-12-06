@@ -2,14 +2,12 @@
 1.tracker.eu.org
 1337.abcvg.info
 admin.52ywp.com
-anime-tracker.aruku.kro.kr
 announce.augrains.com
 bittorrent-tracker.e-n-c-r-y-p-t.net
 bt1.archive.org
 bt2.archive.org
 discover.curiousfacts.blog
 evan.im
-exodus.desync.com
 explodie.org
 kolankoalastree.newtrackon.co.nz
 mail.segso.net
@@ -32,6 +30,7 @@ t2.itrus.su
 torrent.tracker.durukanbal.com
 torrentsmd.com
 tr.abiir.top
+tr.abir.ga
 tr.burnabyhighstar.com
 tr4ck3r.duckdns.org
 tracker-udp.gbitt.info
@@ -40,6 +39,7 @@ tracker.7471.top
 tracker.alt.cx
 tracker.augrains.com
 tracker.bittor.pw
+tracker.bunk.im
 tracker.cn.nyaa.net
 tracker.corpscorp.online
 tracker.dhitechnical.com
@@ -48,6 +48,7 @@ tracker.dler.org
 tracker.ducks.party
 tracker.evergarden.uk
 tracker.foreverpirates.co
+tracker.gmi.gd
 tracker.ilibr.org
 tracker.internetwarriors.net
 tracker.kuroy.me
@@ -66,7 +67,6 @@ tracker.renfei.net
 tracker.skyts.net
 tracker.startwork.cv
 tracker.t-rb.org
-tracker.theoks.net
 tracker.torrent.eu.org
 tracker.torrents.observer
 tracker.transfur.org

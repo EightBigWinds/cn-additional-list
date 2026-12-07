@@ -22,7 +22,9 @@ open.tracker.ink
 opentor.org
 p4p.arenabg.com
 retracker.hotplug.ru
+retracker01-msk-virt.corbina.net
 stairs.lat
+su-data.com
 t.213891.xyz
 t.overflow.biz
 t1.itrus.su
@@ -66,11 +68,9 @@ tracker.qu.ax
 tracker.renfei.net
 tracker.skyts.net
 tracker.startwork.cv
-tracker.t-rb.org
 tracker.torrent.eu.org
 tracker.torrents.observer
 tracker.transfur.org
-tracker.tryhackx.org
 tracker.vectahosting.eu
 tracker.wildkat.net
 tracker.willy.pro

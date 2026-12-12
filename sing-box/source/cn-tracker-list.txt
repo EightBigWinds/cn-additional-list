@@ -20,6 +20,7 @@ open.stealth.si
 open.tracker.cl
 open.tracker.ink
 opentor.org
+opentracker2.lain.moscow
 p4p.arenabg.com
 retracker.hotplug.ru
 retracker01-msk-virt.corbina.net
@@ -38,7 +39,6 @@ tr4ck3r.duckdns.org
 tracker-udp.gbitt.info
 tracker.23794.top
 tracker.7471.top
-tracker.aburaya.live
 tracker.alt.cx
 tracker.augrains.com
 tracker.bittor.pw
@@ -49,7 +49,6 @@ tracker.dhitechnical.com
 tracker.dler.com
 tracker.dler.org
 tracker.ducks.party
-tracker.edkj.club
 tracker.evergarden.uk
 tracker.foreverpirates.co
 tracker.ilibr.org
@@ -71,9 +70,11 @@ tracker.renfei.net
 tracker.skyts.net
 tracker.startwork.cv
 tracker.t-rb.org
+tracker.theoks.net
 tracker.torrent.eu.org
 tracker.torrents.observer
 tracker.transfur.org
+tracker.tryhackx.org
 tracker.vectahosting.eu
 tracker.wildkat.net
 tracker.willy.pro

@@ -64,6 +64,7 @@ tracker.opentrackr.com
 tracker.opentrackr.org
 tracker.openwebtorrent.com
 tracker.peerfect.org
+tracker.pmman.tech
 tracker.qingwapt.org
 tracker.qu.ax
 tracker.renfei.net

@@ -32,13 +32,13 @@ t2.itrus.su
 torrent.tracker.durukanbal.com
 torrentsmd.com
 tr.abiir.top
-tr.burnabyhighstar.com
+tr.abir.ga
 tr4ck3r.duckdns.org
+track3r.site
 tracker-udp.gbitt.info
 tracker.23794.top
 tracker.7471.top
 tracker.aburaya.live
-tracker.alt.cx
 tracker.augrains.com
 tracker.bittor.pw
 tracker.bunk.im
@@ -50,6 +50,7 @@ tracker.dler.org
 tracker.ducks.party
 tracker.edkj.club
 tracker.evergarden.uk
+tracker.fastpeer.top
 tracker.foreverpirates.co
 tracker.ilibr.org
 tracker.internetwarriors.net
@@ -74,7 +75,6 @@ tracker.t-rb.org
 tracker.torrent.eu.org
 tracker.torrents.observer
 tracker.transfur.org
-tracker.tryhackx.org
 tracker.vectahosting.eu
 tracker.wildkat.net
 tracker.willy.pro
@@ -82,4 +82,5 @@ tracker.yume-hatsuyuki.moe
 tracker1.520.jp
 tracker2.dler.org
 v2.iperson.xyz
+www.all4nothin.net
 www.wareztorrent.com

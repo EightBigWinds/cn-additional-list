@@ -7,7 +7,6 @@ bt1.archive.org
 bt2.archive.org
 discover.curiousfacts.blog
 evan.im
-exodus.desync.com
 explodie.org
 kolankoalastree.newtrackon.co.nz
 mail.segso.net
@@ -24,15 +23,16 @@ p4p.arenabg.com
 retracker.hotplug.ru
 seedpeer.net
 stairs.lat
+static.nyap2p.com
 su-data.com
 t.213891.xyz
 t.overflow.biz
+t1.hloli.org
 t1.itrus.su
 t2.itrus.su
 torrent.tracker.durukanbal.com
 torrentsmd.com
 tr.abiir.top
-tr.abir.ga
 tr4ck3r.duckdns.org
 track3r.site
 tracker-udp.gbitt.info
@@ -82,5 +82,4 @@ tracker.yume-hatsuyuki.moe
 tracker1.520.jp
 tracker2.dler.org
 v2.iperson.xyz
-www.all4nothin.net
 www.wareztorrent.com

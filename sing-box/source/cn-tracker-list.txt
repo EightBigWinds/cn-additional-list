@@ -1,4 +1,3 @@
-004430.xyz
 1.tracker.eu.org
 1337.abcvg.info
 announce.augrains.com
@@ -7,6 +6,7 @@ bt1.archive.org
 bt2.archive.org
 discover.curiousfacts.blog
 evan.im
+exodus.desync.com
 explodie.org
 kolankoalastree.newtrackon.co.nz
 mail.segso.net
@@ -27,16 +27,13 @@ static.nyap2p.com
 su-data.com
 t.213891.xyz
 t.overflow.biz
-t1.hloli.org
 t1.itrus.su
 t2.itrus.su
 torrent.tracker.durukanbal.com
 torrentsmd.com
 tr.abiir.top
 tr.abir.ga
-tr.burnabyhighstar.com
 tr4ck3r.duckdns.org
-track3r.site
 tracker-udp.gbitt.info
 tracker.23794.top
 tracker.7471.top
@@ -73,6 +70,7 @@ tracker.renfei.net
 tracker.skyts.net
 tracker.startwork.cv
 tracker.t-rb.org
+tracker.theoks.net
 tracker.torrent.eu.org
 tracker.torrents.observer
 tracker.transfur.org

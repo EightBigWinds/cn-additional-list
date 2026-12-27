@@ -6,7 +6,6 @@ bt1.archive.org
 bt2.archive.org
 discover.curiousfacts.blog
 evan.im
-exodus.desync.com
 explodie.org
 kolankoalastree.newtrackon.co.nz
 mail.segso.net
@@ -21,7 +20,6 @@ open.tracker.ink
 opentor.org
 p4p.arenabg.com
 retracker.hotplug.ru
-retracker01-msk-virt.corbina.net
 seedpeer.net
 stairs.lat
 static.nyap2p.com
@@ -35,15 +33,16 @@ torrentsmd.com
 tr.abiir.top
 tr.abir.ga
 tr4ck3r.duckdns.org
+track3r.site
 tracker-udp.gbitt.info
 tracker.23794.top
 tracker.7471.top
+tracker.aburaya.live
 tracker.augrains.com
 tracker.bittor.pw
 tracker.bunk.im
 tracker.cn.nyaa.net
 tracker.corpscorp.online
-tracker.dhitechnical.com
 tracker.dler.com
 tracker.dler.org
 tracker.ducks.party
@@ -53,6 +52,7 @@ tracker.fastpeer.top
 tracker.foreverpirates.co
 tracker.gmi.gd
 tracker.ilibr.org
+tracker.internetwarriors.net
 tracker.ixuexi.click
 tracker.jdx3.org
 tracker.kuroy.me

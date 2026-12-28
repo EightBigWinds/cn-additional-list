@@ -26,12 +26,12 @@ static.nyap2p.com
 su-data.com
 t.213891.xyz
 t.overflow.biz
+t1.hloli.org
 t1.itrus.su
 t2.itrus.su
-torrent.tracker.durukanbal.com
 torrentsmd.com
 tr.abiir.top
-tr.abir.ga
+tr.btube3.com
 tr4ck3r.duckdns.org
 track3r.site
 tracker-udp.gbitt.info
@@ -76,6 +76,7 @@ tracker.theoks.net
 tracker.torrent.eu.org
 tracker.torrents.observer
 tracker.transfur.org
+tracker.tryhackx.org
 tracker.vectahosting.eu
 tracker.wildkat.net
 tracker.willy.pro

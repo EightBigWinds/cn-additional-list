@@ -6,6 +6,7 @@ bt1.archive.org
 bt2.archive.org
 discover.curiousfacts.blog
 evan.im
+exodus.desync.com
 explodie.org
 kolankoalastree.newtrackon.co.nz
 mail.segso.net
@@ -31,7 +32,7 @@ t1.itrus.su
 t2.itrus.su
 torrentsmd.com
 tr.abiir.top
-tr.btube3.com
+tr.abir.ga
 tr4ck3r.duckdns.org
 track3r.site
 tracker-udp.gbitt.info

@@ -70,7 +70,6 @@ tracker.qu.ax
 tracker.renfei.net
 tracker.skyts.net
 tracker.startwork.cv
-tracker.t-rb.org
 tracker.theoks.net
 tracker.torrent.eu.org
 tracker.torrents.observer
